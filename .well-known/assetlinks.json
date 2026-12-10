@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.hereiam.app",
+    "sha256_cert_fingerprints": ["DC:E4:05:77:3C:00:9C:EE:83:68:5F:76:93:AF:38:CE:01:41:2F:50:0A:DF:AE:4F:8B:41:3E:32:61:E1:1E:EF"]
+  }
+}]
